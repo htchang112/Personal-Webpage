@@ -47,7 +47,7 @@ Use fade, slide, and glow transitions. Avoid sharp bounces, loud easing, or fast
 
 ## Content Format
 
-The content style is bilingual and poetic but structured. Section labels combine Chinese and English, for example `山徑 · Trail` or `閱讀 · READ`. Article data in `articles.js` should include:
+The content style is bilingual and poetic but structured. Section labels combine Chinese and English, for example `山徑 · Trail` or `閱讀 · READ`. Article data in `data/articles.js` should include:
 
 - `title`, `subtitle`, `date`, and `section`
 - compact `meta` entries with short tags

@@ -6,23 +6,23 @@ This is a static personal webpage that runs React through browser-loaded UMD scr
 
 - `index.html` is the main orbit homepage entry point.
 - `reading.html` is the standalone article-reading entry point.
-- `main.jsx` wires the homepage scene, orbit, drawer, guide, and tweak controls.
-- `reading.jsx` renders article pages using data from `articles.js`.
-- `orbit.jsx`, `atmosphere.jsx`, `moth.jsx`, `panel.jsx`, and `tweaks-panel.jsx` hold visual and interaction components.
-- `nav.js` contains shared navigation behavior.
-- `articles.js` stores article content and metadata.
+- `pages/main.jsx` wires the homepage scene, orbit, drawer, guide, and tweak controls.
+- `pages/reading.jsx` renders article pages using data from `data/articles.js`.
+- `components/orbit.jsx`, `components/atmosphere.jsx`, `components/moth.jsx`, `components/panel.jsx`, and `components/tweaks-panel.jsx` hold visual and interaction components.
+- `scripts/nav.js` contains shared navigation behavior.
+- `data/articles.js` stores article content and metadata.
 
-Keep new source files at the repository root unless the project is intentionally reorganized.
+Keep new source files in the matching folder unless the project is intentionally reorganized.
 
 ## Build, Test, and Development Commands
 
 There is no install or build step. Serve the directory locally so relative scripts and browser behavior match production:
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 5500
 ```
 
-Visit `http://localhost:8000/` for the homepage or `http://localhost:8000/reading.html?id=yushan-2025-11` for a reading page.
+Visit `http://localhost:5500/` for the homepage or `http://localhost:5500/reading.html?id=yushan-2025-11` for a reading page.
 
 Use browser DevTools to check console errors, responsive layout, animation performance, and CDN loading.
 
@@ -51,4 +51,4 @@ Pull requests should include a concise summary, pages changed, manual verificati
 
 ## Security & Configuration Tips
 
-External scripts use CDN URLs with integrity attributes. When updating CDN versions, update the matching `integrity` value and test both entry points. Do not commit secrets or private notes in `articles.js`; it is public client-side data.
+External scripts use CDN URLs with integrity attributes. When updating CDN versions, update the matching `integrity` value and test both entry points. Do not commit secrets or private notes in `data/articles.js`; it is public client-side data.
